@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Avatar Live</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: black; /* you can also use transparent if TikTok allows */
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+    #avatar {
+      width: 100vw; /* full width */
+      height: 100vh; /* full height */
+      object-fit: contain; /* keeps aspect ratio */
+    }
+  </style>
+</head>
+<body>
+  <img id="avatar" src="https://i.postimg.cc/ryCcdJzB/Idle.gif">
+
+  <script>
+    const avatar = document.getElementById("avatar");
+    let state = 0;
+
+    avatar.addEventListener("click", function(){
+      if(state === 0){
+        avatar.src = "https://i.postimg.cc/qqQ91137/Talking.gif";
+        state = 1;
+      } else {
+        avatar.src = "https://i.postimg.cc/ryCcdJzB/Idle.gif";
+        state = 0;
+      }
+    });
+  </script>
+</body>
+</html>
